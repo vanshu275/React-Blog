@@ -1,6 +1,6 @@
 import { Client, Account, ID } from "appwrite";
 import conf from "../conf/conf";
-
+  
 class AuthService {
     client = new Client();
     account;
